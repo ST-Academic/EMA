@@ -14,3 +14,15 @@ footer{border-top:5px solid transparent;border-image:linear-gradient(90deg,#247b
 .home-banner{border-bottom:4px solid #d4eb9b}
 .quick a{border-bottom:3px solid #d4eb9b}
 @media(max-width:600px){.page-title:before{right:-115px;opacity:.7}.page-title:after{right:-90px}.sectionhead h2:after{width:54px}}
+
+/* Supplied nature artwork frames page headings; long content stays white. */
+body{background:#fff}
+.page-title{background-color:#fff;background-image:url('../images/ema-nature-background.jpg');background-repeat:no-repeat;background-position:center;background-size:cover;min-height:280px;display:flex;align-items:center;border-bottom:1px solid #e1ebd5}
+.page-title:before,.page-title:after{display:none}
+.page-title>.wrap{padding-top:20px;padding-bottom:20px}
+.page-title h1,.page-title p{max-width:75%}
+main>section,main section:nth-of-type(even){background:#fff}
+.executive-messages{background:#fff url('../images/ema-nature-background.jpg') center top / 100% auto no-repeat;padding-top:64px}
+.executive-messages .sectionhead{background:rgba(255,255,255,.9);padding:18px 22px;border-radius:14px}
+.message-track{background:#fff}
+@media(max-width:600px){.page-title{min-height:200px;background-size:auto 100%;background-position:center}.page-title h1,.page-title p{max-width:85%}.page-title h1{font-size:30px!important}.executive-messages{padding-top:35px;background-size:auto 230px}}
